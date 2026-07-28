@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Yes ❤️</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ffd7e8,#fff7fb);height:100vh;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.wrap{text-align:center;width:100%;max-width:900px;padding:20px}.gif{margin-bottom:10px}.env{position:relative;width:360px;height:240px;margin:20px auto;cursor:pointer}
+.base{position:absolute;bottom:0;width:100%;height:180px;background:#fff;border-radius:0 0 18px 18px;box-shadow:0 15px 35px rgba(0,0,0,.25)}
+.flap{position:absolute;width:0;height:0;border-left:180px solid transparent;border-right:180px solid transparent;border-top:120px solid #ff90b7;transform-origin:top;transition:.8s}
+.seal{position:absolute;left:50%;top:90px;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:#c11b54;color:#fff;display:flex;align-items:center;justify-content:center}
+.letter{position:absolute;left:50%;top:25px;transform:translateX(-50%) translateY(120px);width:92%;height:78vh;background:#fffdf8;border-radius:22px;padding:20px;box-shadow:0 15px 40px rgba(0,0,0,.25);opacity:0;transition:1s}
+.open .flap{transform:rotateX(180deg)}.open .letter{opacity:1;transform:translateX(-50%) translateY(-170px)}
+.frame{width:210px;height:210px;margin:auto;padding:10px;border-radius:24px;background:linear-gradient(45deg,#d4af37,#fff,#d4af37);box-shadow:0 0 20px gold}
+.frame img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.scroll{margin-top:18px;height:38vh;overflow:auto;padding:15px;border:2px dashed #e5b8c8;border-radius:16px;line-height:1.8;color:#5c3d48;background:#fff8fb}
+.controls{margin-top:15px}.btn{padding:10px 22px;border:none;border-radius:30px;background:#ff4f8b;color:#fff;cursor:pointer;margin:5px}
+.float{position:fixed;animation:f 7s linear infinite}@keyframes f{from{transform:translateY(100vh)}to{transform:translateY(-20vh)}}
+</style></head><body><div class='wrap'>
+<div class='gif'>
+<!-- Paste your Tenor embed code below -->
+<img src="mochi-cat.gif" height="150px" width="250px">
+<!-- TENOR GIF HERE -->
+</div>
+<h1>here it is !! click on the heart of envelope💝</h1>
+<div class='env' id='env'><div class='flap'></div><div class='base'></div><div class='seal'>❤</div>
+<div class='letter'>
+<div class='frame'><img src='her.jpg' style="object-position: center top;">></div>
+<h2>💖 this is it gurll 💖</h2>
+<div class='scroll'>I don't usually write long messages, but I wanted to tell you the rehesya today. 
+
+thannkuuuuuuu for being a part of my life , making my normal boring exhausting days into so freaking special that I couldn't even realized it. Talking to you, laughing with you , and just having you around has become something I never want to take for granted. 
+
+ik i won't always get things right , and I'll probably make mistakes sometimes, but I promise I'll always try ,keep choosing us and putting effort as much as I can . You deserve someone who shows up, and that's the kind of person I want to be for you .
+
+I hope we keep making memories, supporting each other , and skyrocket grow together. No matter how busy life gets, I'll always make time for you beacause you're important resource or thing or soul or whatever you can say , to me .
+
+I'm as lucky as hell to have you , and I hope I never give you a reason to doubt how much you mean to me . you're insane gurllllll
+
+this letter is written by me btw . No AI model was harmed in making this content .
+
+Happy Girlfriend's Day.💝</div>
+<div class='controls'><button class='btn' onclick='closeEnv(event)'>✖ Close</button><button class='btn' onclick='history.back()'>⬅ Back</button></div>
+</div></div></div>
+<script>
+const env=document.getElementById('env');env.onclick=e=>{if(e.target.tagName!=='BUTTON')env.classList.add('open')}
+function closeEnv(e){e.stopPropagation();env.classList.remove('open')}
+for(let i=0;i<24;i++){let d=document.createElement('div');d.className='float';d.textContent=Math.random()>.5?'❤':'✨';d.style.color = "#ff2d55";d.style.left=Math.random()*100+'vw';d.style.animationDelay=(-Math.random()*6)+'s';d.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(d);}
+</script></body></html>
